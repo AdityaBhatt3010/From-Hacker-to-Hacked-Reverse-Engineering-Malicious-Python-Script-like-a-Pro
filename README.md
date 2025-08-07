@@ -346,7 +346,7 @@ If you’re in cybersecurity, ethical hacking, or just curious about malware—*
 Keep your ports closed, your mind open, <br/>
 and never stop reversing the world—one script at a time.** <br/>
 **Stay Curious. Stay Relentless. Stay Safe.** <br/>
-**~ Aditya Bhatt**🗿🤖💻 <br/>
+**- Aditya Bhatt** 🗿🤖💻 <br/>
 
 ---
 
