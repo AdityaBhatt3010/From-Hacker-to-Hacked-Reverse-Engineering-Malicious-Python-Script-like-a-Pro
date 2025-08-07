@@ -1,4 +1,4 @@
-# **From Hacker to Hacked? Reverse Engineering a Malicious Python Script Like a Pro🗿**
+# **From Hacker to Hacked? Reverse Engineering a Malicious Python Script Like Pro🗿**
 
 ### ⚠️ **Disclaimer: This article is for educational and awareness purposes only.** <br/>
 > The code shared below is **malicious** in nature and has been **partially redacted or analyzed** to avoid any unethical usage. <br/>
